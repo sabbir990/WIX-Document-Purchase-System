@@ -1,0 +1,5 @@
+{
+  "$schema": "https://dev.wix.com/wix-cli/schemas/dashboard-page.json",
+  "id": "db3cb8a3-750a-4cf8-8b80-cc2fd0d690dc",
+  "title": "Document Purchase System"
+}

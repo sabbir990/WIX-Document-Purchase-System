@@ -1,0 +1,5 @@
+{
+  "$schema": "https://dev.wix.com/wix-cli/schemas/wix-config.json",
+  "appId": "8f3adc85-391f-485d-8ce7-7522c5e9fb37",
+  "projectId": "document-purchase-system"
+}

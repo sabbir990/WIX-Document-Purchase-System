@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "skills": {
+    "wds-docs": {
+      "source": "wix/skills",
+      "sourceType": "github",
+      "computedHash": "38b417a2053f1470cc59c7f2cbb84094ea25cf7fc4a043b5d17ae209597c6a6e"
+    },
+    "wix-cli-app-validation": {
+      "source": "wix/skills",
+      "sourceType": "github",
+      "computedHash": "f86d574554451724c4a30bcab67891bca5a70287e892d5d1ab5f7bf482653e63"
+    },
+    "wix-cli-backend-api": {
+      "source": "wix/skills",
+      "sourceType": "github",
+      "computedHash": "ce86e0ae16592adbec3244040407be7656c5922f23cb41ec58866389b28c3d09"
+    },
+    "wix-cli-backend-event": {
+      "source": "wix/skills",
+      "sourceType": "github",
+      "computedHash": "4a249f903cfee5bbfc768775f9c2217b31540763b995b3be6a5e195eedf8da1a"
+    },
+    "wix-cli-dashboard-menu-plugin": {
+      "source": "wix/skills",
+      "sourceType": "github",
+      "computedHash": "c8766cb01c62cda9fe4d0cc1c725a3bafaadf83d1deedb586544ef92bf66fdab"
+    },
+    "wix-cli-dashboard-modal": {
+      "source": "wix/skills",
+      "sourceType": "github",
+      "computedHash": "4162115f4c12ae262e6fcc9d0624394a2503de9daf8e68a1e77a675c3e77e7a7"
+    },
+    "wix-cli-dashboard-page": {
+      "source": "wix/skills",
+      "sourceType": "github",
+      "computedHash": "0a3975140beb51d8fa69dec9e30d106b077da64de5014444fadb92cf619260dc"
+    },
+    "wix-cli-dashboard-plugin": {
+      "source": "wix/skills",
+      "sourceType": "github",
+      "computedHash": "517afa10d5f6c1a84156ae095c5700aa30dfca91c227e882935b71798fd1e673"
+    },
+    "wix-cli-data-collection": {
+      "source": "wix/skills",
+      "sourceType": "github",
+      "computedHash": "bdc32e1ecdf2e015b71fd8bb04d3a400c93b28130866d20f1cca6c0899ffff61"
+    },
+    "wix-cli-embedded-script": {
+      "source": "wix/skills",
+      "sourceType": "github",
+      "computedHash": "942d8505f84a06c59fca16cf38e9e29c5ae68b059b8ad1e79f6c56e5b4d75418"
+    },
+    "wix-cli-extension-registration": {
+      "source": "wix/skills",
+      "sourceType": "github",
+      "computedHash": "eb9d99dd09d71f763e78fefffca9c2d227421b0ec1506db83f674ec13cc25841"
+    },
+    "wix-cli-orchestrator": {
+      "source": "wix/skills",
+      "sourceType": "github",
+      "computedHash": "cc15772499167c5caf755a27df9ad088b3d68f334a65c246d8ec4f766b22354b"
+    },
+    "wix-cli-service-plugin": {
+      "source": "wix/skills",
+      "sourceType": "github",
+      "computedHash": "2953c8d0bcb7e51ca09eca8433cb67f0c72493a883027ee8be95490e2b3c1cb4"
+    },
+    "wix-cli-site-component": {
+      "source": "wix/skills",
+      "sourceType": "github",
+      "computedHash": "c21f14bf83aa403ab6ccbbade98a42de1123711846d55bdb3994ba7d102207e2"
+    },
+    "wix-cli-site-plugin": {
+      "source": "wix/skills",
+      "sourceType": "github",
+      "computedHash": "ed2ec8be25ced076062d85aeb0df647d56e95862bb10e0e75c371a55f9181c04"
+    },
+    "wix-cli-site-widget": {
+      "source": "wix/skills",
+      "sourceType": "github",
+      "computedHash": "dd9839d25276f67eea84f18fa291788664b4620ce6e6752516e6a119b69831d2"
+    },
+    "wix-stores-versioning": {
+      "source": "wix/skills",
+      "sourceType": "github",
+      "computedHash": "7ba09e79185a39881a34a7debfb08cce0c92c14eff671f3104670078845fafb1"
+    }
+  }
+}
