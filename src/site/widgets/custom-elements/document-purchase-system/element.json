@@ -1,0 +1,27 @@
+{
+  "$schema": "https://dev.wix.com/wix-cli/schemas/custom-element.json",
+  "id": "7cb62105-5647-4aaf-955c-aa91f2687d86",
+  "name": "Document Purchase System",
+  "width": {
+    "defaultWidth": 450,
+    "allowStretch": true
+  },
+  "height": {
+    "defaultHeight": 250
+  },
+  "installation": {
+    "autoAddToSite": true
+  },
+  "behaviors": {
+    "dashboard": {
+      "dashboardPageComponentId": "db3cb8a3-750a-4cf8-8b80-cc2fd0d690dc"
+    }
+  },
+  "presets": [
+    {
+      "id": "19b95995-6f47-4ea8-8a53-780d626aa883",
+      "thumbnailUrl": "../../../../assets/document-purchase-system/thumbnail.png"
+    }
+  ]
+}
+
